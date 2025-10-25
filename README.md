@@ -9,6 +9,15 @@ This project implements Dropbox API integration for authentication and team info
 | `/oauth2/token` | Get access token using authorization code | POST |
 | `/2/team/get_info` | Retrieve team information | POST |
 
+## Service Implementation
+
+The `DropboxAuthService` handles all Dropbox API interactions including:
+- OAuth2 token generation using authorization code
+- Team information retrieval with proper JSON content type
+- Request and response logging for debugging
+
+Reference: [DropboxAuthService.java](https://github.com/Rytnix/Dropbox/blob/SayNoToMaster/src/main/java/com/cloudEagle/Assessment/service/dropBoxAuthService.java)
+
 ## Configuration
 
 Update the following keys in `src/main/resources/application.properties` file:
